@@ -1,0 +1,73 @@
+/**
+ * Styles: Global
+ * Global rules and background.
+ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+body {
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 14px;
+  color: var(--text);
+}
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+input {
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+}
+input:focus {
+  outline: 1.5px solid var(--primary);
+}
+h1 {
+  font-size: 30px;
+  color: var(--title);
+}
+h3 {
+  font-size: 16px;
+  color: var(--title);
+}
+.muted {
+  color: var(--grey);
+}
+.right {
+  text-align: right;
+}
+.capital {
+  text-transform: capitalize;
+}
+.lucide {
+  flex-shrink: 0;
+}
+
+.login,
+.shell {
+  min-height: 100vh;
+  background: radial-gradient(circle 210px at 90px 70px, #7cc4ec55 99%, #0000),
+    radial-gradient(
+      circle 230px at calc(100% - 110px) calc(100% - 60px),
+      #7cc4ec44 99%,
+      #0000
+    ),
+    linear-gradient(135deg, #eaf5fc, #ddeffa, #f6fafd);
+}

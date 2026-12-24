@@ -1,0 +1,70 @@
+/**
+ * Styles: Maps
+ * Styling for maps.
+ */
+.map {
+  height: clamp(220px, 40vh, 330px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-image: repeating-linear-gradient(35deg, #ffffff55 0 15px, transparent 15px 90px);
+}
+.map small {
+  position: absolute;
+  top: 14px;
+  letter-spacing: 1.3px;
+  font-weight: 700;
+  color: var(--muted);
+}
+.pin { color: var(--link); }
+.pin .ic { width: 42px; height: 42px; }
+.fab {
+  position: absolute;
+  right: 14px;
+  bottom: 34px;
+  width: 40px;
+  height: 40px;
+  border-radius: 13px;
+  background: #9ad7ff;
+  color: #16212e;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 5px 12px #78bfea80;
+}
+.map em {
+  position: absolute;
+  right: 10px;
+  bottom: 14px;
+  font-size: 10px;
+  font-weight: 600;
+  font-style: normal;
+}
+.route-map {
+  height: clamp(190px, 32vh, 260px);
+  position: relative;
+}
+.route-map svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: #3478b8;
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+.route-map circle { stroke: none; }
+.route-map div {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: var(--link);
+}
+.route-map div .ic { width: 40px; height: 40px; }
+

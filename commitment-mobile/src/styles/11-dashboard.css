@@ -1,0 +1,39 @@
+/**
+ * Styles: Dashboard
+ * Styling for dashboard.
+ */
+.hello {
+  padding: 13px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.hello > div:first-child { min-width: 0; }
+.hello h1 { margin: 4px 0 9px; overflow-wrap: anywhere; }
+.hello .btn.sm { min-height: 34px; padding: 6px 10px; font-size: 11.5px; }
+.clock {
+  padding: 8px 10px;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  font-size: 10.5px;
+  align-self: flex-start;
+  flex-shrink: 0;
+  box-shadow: 3px 5px 12px var(--s1);
+}
+.clock b { font-size: 14px; margin-bottom: 2px; }
+.sect { font-size: 16px; margin-top: 3px; }
+.group { padding: 11px 10px 9px 13px; }
+.group h3 { font-size: 13.5px; margin-bottom: 4px; }
+.group p { font-size: 12px; }
+.urow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 0;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+.urow span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.ut { width: 58px; flex-shrink: 0; }
+

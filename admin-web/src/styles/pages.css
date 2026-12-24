@@ -1,0 +1,46 @@
+/**
+ * Styles: Pages
+ * Reports and Configuration pages.
+ */
+.reports {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.report {
+  min-height: 242px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+}
+.report > .lucide {
+  width: 36px;
+  height: 36px;
+  color: var(--c);
+}
+.report h3 {
+  margin: 0;
+}
+.report .btn {
+  margin-top: 6px;
+}
+
+.config {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 18px;
+  align-items: start;
+}
+.config > .card .chips {
+  flex-direction: row;
+}
+.config > .card:first-child .chips {
+  flex-direction: column;
+}
+.config > .card:first-child .chips button {
+  text-align: center;
+}

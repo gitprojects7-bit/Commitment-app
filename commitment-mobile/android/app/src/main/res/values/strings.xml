@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Commitment App</string>
+    <string name="title_activity_main">Commitment App</string>
+    <string name="package_name">com.commitment.app</string>
+    <string name="custom_url_scheme">com.commitment.app</string>
+</resources>

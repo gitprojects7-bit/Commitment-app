@@ -1,0 +1,110 @@
+/**
+ * Styles: Calendar and time picker
+ * Styling for calendar and time picker.
+ */
+.cal { display: flex; flex-direction: column; gap: 8px; }
+.cal-head { display: flex; align-items: center; justify-content: space-between; }
+.cal-head b { font-size: 14px; }
+.cal-head > span { width: 38px; }
+.cal-head button.cal-title {
+  width: auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 14px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+}
+.cal-pick {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  max-height: 250px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.cal-pick button {
+  min-height: 42px;
+  border-radius: 12px;
+  background: var(--field);
+  border: 1px solid var(--line);
+  font-size: 13px;
+}
+.cal-pick button.on {
+  background: linear-gradient(135deg, #5fbaff, #2f78b8);
+  color: #fff;
+  font-weight: 700;
+}
+.cal-pick button:disabled { opacity: 0.28; }
+.cal-head button {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #78c9ff26;
+  color: var(--link);
+}
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 3px;
+  text-align: center;
+}
+.cal-grid small { color: var(--muted); font-weight: 600; padding: 4px 0; }
+.cal-grid button {
+  aspect-ratio: 1;
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  font-size: 12.5px;
+  border: 1.4px solid transparent;
+  transition: background 0.15s;
+}
+.cal-grid button.today { border-color: #5bb6f5; }
+.cal-grid button.on {
+  background: linear-gradient(135deg, #5fbaff, #2f78b8);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 4px 10px #3478b84d;
+}
+.cal-grid button:disabled { opacity: 0.28; }
+.time { display: flex; gap: 8px; }
+.tcol {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: center;
+}
+.tcol small { color: var(--muted); font-weight: 600; }
+.tcol > div {
+  position: relative;
+  height: 186px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  padding: 5px;
+  border-radius: 15px;
+  background: var(--field);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.tcol button {
+  flex-shrink: 0;
+  min-height: 38px;
+  border-radius: 11px;
+  font-size: 14px;
+}
+.tcol button.on {
+  background: linear-gradient(135deg, #5fbaff, #2f78b8);
+  color: #fff;
+  font-weight: 700;
+}
+

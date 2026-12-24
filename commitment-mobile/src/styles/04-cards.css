@@ -1,0 +1,22 @@
+/**
+ * Styles: Cards
+ * Styling for cards.
+ */
+.clay {
+  position: relative;
+  border-radius: min(var(--r, 22px), 22px);
+  background: linear-gradient(135deg, var(--a, var(--card-a)), var(--b, var(--card-b)));
+  border: 1px solid var(--edge);
+  box-shadow:
+    6px 9px 22px var(--s1),
+    -6px -6px 14px var(--s2),
+    0 2px 6px var(--s3);
+}
+[data-theme="dark"] .clay { background: linear-gradient(135deg, #26384b, #1b2a3a); }
+.form {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+

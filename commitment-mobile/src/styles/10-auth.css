@@ -1,0 +1,88 @@
+/**
+ * Styles: Auth
+ * Styling for auth.
+ */
+.auth-card {
+  width: 100%;
+  max-width: 370px;
+  padding: 22px 19px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.auth-card > * { animation: rise 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+.logo {
+  width: 54px;
+  height: 54px;
+  margin: 0 auto;
+  border-radius: 17px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(135deg, #5db2ec, #2f80b7);
+  box-shadow: 0 9px 20px #2f80b752;
+}
+.logo .ic { width: 30px; height: 30px; }
+.brand-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 4px;
+}
+.brand {
+  font-size: 18px;
+  letter-spacing: 1.1px;
+  text-align: center;
+}
+.brand.sm { font-size: 16.5px; letter-spacing: 0.4px; }
+.lead {
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.lead b { color: var(--ink); word-break: break-all; }
+.forgot {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -8px;
+}
+.forgot .tb { padding: 7px 2px; font-size: 12px; }
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+.steps i {
+  width: 18px;
+  height: 5px;
+  border-radius: 6px;
+  background: #78bfea40;
+}
+.steps i.on { width: 30px; background: #3478b8; }
+.switch { text-align: center; color: var(--muted); font-size: 12.5px; }
+.switch .tb { padding: 8px 3px; }
+.otpbox {
+  display: flex;
+  gap: clamp(5px, 2vw, 8px);
+  justify-content: center;
+}
+.otpbox.shake { animation: shake 0.45s; }
+.otpbox input {
+  flex: 1;
+  min-width: 0;
+  width: 0;
+  max-width: 42px;
+  height: 48px;
+  padding: 0;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 13px;
+  border: 1.4px solid var(--line);
+  background: var(--field);
+  outline: 0;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.otpbox input:focus { border-color: #5bb6f5; box-shadow: 0 0 0 3px #78c9ff33; }
+.otpbox input.filled { border-color: #3478b8; }
+

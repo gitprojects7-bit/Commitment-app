@@ -1,0 +1,13 @@
+/**
+ * Styles: Variables
+ * Colour and design tokens.
+ */
+:root {
+  --primary: #2f80b7;
+  --primary-dark: #1d5f8f;
+  --light: #eaf5fd;
+  --border: #e1e8ef;
+  --text: #18232e;
+  --grey: #7d8995;
+  --title: #0b2a5b;
+}

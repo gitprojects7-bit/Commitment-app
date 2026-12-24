@@ -1,0 +1,113 @@
+/**
+ * Styles: Layout
+ * Styling for layout.
+ */
+.app {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  padding: var(--safe-top) 0 0;
+  background: radial-gradient(circle at 15% 0%, #d4efff 0, transparent 45%),
+    radial-gradient(circle at 100% 100%, #c9e9ff 0, transparent 40%), var(--bg);
+}
+[data-theme="dark"] .app { background: var(--bg); }
+.routes {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+.route {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+}
+.route + .route { animation: slide 0.3s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.pager {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+.track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.34s cubic-bezier(0.22, 0.8, 0.24, 1);
+}
+.track.dragging { transition: none; }
+.page {
+  flex: 0 0 100%;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.screen {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.screen > main {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 10px var(--gutter) 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+.screen > main > * { flex-shrink: 0; }
+.screen > main.center {
+  padding: 48px var(--gutter) calc(20px + var(--safe-bottom));
+}
+.center > .clay { margin: auto; }
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--blob);
+  pointer-events: none;
+  opacity: 0.65;
+  animation: drift 10s ease-in-out infinite alternate;
+}
+.b1 { width: 150px; height: 150px; top: -65px; left: -35px; }
+.b2 { width: 160px; height: 160px; right: -55px; bottom: -60px; animation-duration: 13s; }
+.appbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  min-height: 46px;
+  padding: 0 var(--gutter);
+}
+.float {
+  position: absolute;
+  z-index: 2;
+  top: 6px;
+  left: 8px;
+}
+.ib {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--field);
+  border: 1px solid var(--edge);
+}
+

@@ -1,0 +1,209 @@
+/**
+ * Styles: Dashboard
+ * Cards and dashboard.
+ */
+.card {
+  padding: 16px 20px;
+  border: 1px solid #dceaf5;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fff, #f7fbff);
+  box-shadow: 0 5px 16px #1e5a8c1a;
+}
+.card header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 38px;
+  margin-bottom: 12px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.stats > .card {
+  height: 96px;
+  padding: 0 18px;
+  margin: 0;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 6fr 5fr;
+  gap: 20px;
+}
+.tall {
+  min-height: 300px;
+}
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.stat > div {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.3;
+}
+.stat i,
+.mini i {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: var(--c);
+  color: #fff;
+  font-style: normal;
+}
+.stat i {
+  box-shadow: 0 8px 18px color-mix(in srgb, var(--c) 35%, transparent);
+}
+.stat small,
+.stat b,
+.stat em,
+.mini small,
+.mini b {
+  display: block;
+}
+small {
+  color: var(--grey);
+}
+.stat b {
+  font-size: 22px;
+  color: var(--title);
+}
+.stat em {
+  font-size: 12px;
+  font-style: normal;
+  color: #2ead54;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.minis {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.mini {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 14px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--c) 12%, #fff);
+  transition: transform 0.18s;
+}
+.mini:hover {
+  transform: translateY(-4px);
+}
+.mini i {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+}
+.mini b {
+  font-size: 19px;
+  color: var(--title);
+}
+.blue {
+  --c: #5aa9f0;
+}
+.green {
+  --c: #2ead54;
+}
+.orange {
+  --c: #f5a623;
+}
+.red {
+  --c: #e83e3e;
+}
+.purple {
+  --c: #7b61ff;
+}
+.chart-box {
+  position: relative;
+}
+.chart {
+  display: block;
+  width: 100%;
+  font-size: 11px;
+  fill: var(--grey);
+}
+.chart line {
+  stroke: #e3e9ef;
+  stroke-dasharray: 4 4;
+}
+.chart .line {
+  fill: none;
+  stroke: #0b9150;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.chart .pin {
+  fill: #fff;
+  stroke: #0b9150;
+  stroke-width: 2.5;
+}
+.chart-tip {
+  position: absolute;
+  z-index: 2;
+  min-width: 112px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 8px 20px #16406626;
+  pointer-events: none;
+  transform: translate(14px, -50%);
+}
+.chart-tip.flip {
+  transform: translate(calc(-100% - 14px), -50%);
+}
+.chart-tip small {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+.chart-tip b {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text);
+}
+.chart-tip i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #0b9150;
+}
+.health {
+  margin-bottom: 14px;
+}
+.stat .health {
+  margin: 0;
+}
+.health span {
+  display: flex;
+  justify-content: space-between;
+}
+.health b {
+  color: var(--c);
+}
+.track {
+  height: 7px;
+  margin-top: 7px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--c) 16%, #fff);
+}
+.track i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--c);
+  transition: width 0.8s ease;
+}

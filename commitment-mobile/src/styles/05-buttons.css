@@ -1,0 +1,44 @@
+/**
+ * Styles: Buttons
+ * Styling for buttons.
+ */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #bfe7ff, #7fc8ff);
+  color: #16212e;
+  font-weight: 700;
+  font-size: 12.5px;
+  letter-spacing: 0.3px;
+  box-shadow:
+    0 6px 16px #78bfea59,
+    inset 0 1px 0 #ffffffb3;
+  transition: transform 0.15s;
+}
+.btn:active:not(:disabled) { transform: scale(0.97); }
+.btn.block { width: 100%; }
+.btn.sm { min-height: 38px; padding: 8px 16px; font-size: 12px; border-radius: 12px; }
+.btn.out {
+  background: #ffffff66;
+  color: var(--ink);
+  border: 1.2px solid #78bfea;
+  box-shadow: none;
+}
+[data-theme="dark"] .btn.out { background: #ffffff10; }
+.btn.out.red { color: var(--danger); border-color: var(--danger); }
+.two > .btn { flex: 1; padding: 10px 6px; font-size: 12px; }
+.tb {
+  padding: 8px 10px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--link);
+}
+.tb.danger { color: var(--danger); }
+.tb.end { align-self: flex-end; }
+

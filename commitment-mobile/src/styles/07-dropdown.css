@@ -1,0 +1,71 @@
+/**
+ * Styles: Dropdown
+ * Styling for dropdown.
+ */
+.sel { width: 100%; scroll-margin: 12px; }
+.sel-btn > span {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sel-btn > .ic { transition: transform 0.22s; }
+.sel.open .sel-btn > .ic { transform: rotate(180deg); }
+.sel-menu {
+  margin-top: 6px;
+  padding: 5px;
+  border-radius: 15px;
+  background: var(--menu);
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 24px #78bfea38;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  animation: drop 0.2s ease;
+}
+.sel-menu > button[role="option"] {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 8px 11px;
+  border-radius: 11px;
+  text-align: left;
+  font-size: 13px;
+  transition: background 0.18s;
+}
+.sel-menu > button.on {
+  background: #78c9ff26;
+  color: var(--link);
+  font-weight: 600;
+}
+.sel-menu .txt { flex: 1; }
+.box {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  border: 1.6px solid #78bfea;
+  background: var(--field);
+  transition: background 0.18s;
+}
+.on > .box {
+  background: linear-gradient(135deg, #5fbaff, #2f78b8);
+  border-color: #2f78b8;
+  color: #fff;
+  box-shadow: 0 3px 8px #3478b84d;
+}
+.box .ic { width: 14px; height: 14px; }
+.sel-done {
+  min-height: 38px;
+  margin-top: 4px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #bfe7ff, #7fc8ff);
+  color: #16212e;
+  font-size: 12px;
+  font-weight: 700;
+}
+

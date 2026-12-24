@@ -1,0 +1,43 @@
+/**
+ * Styles: Tokens
+ * Styling for tokens.
+ */
+:root {
+  color-scheme: light;
+  --bg: #eaf7ff;
+  --ink: #1d2430;
+  --muted: #5d6876;
+  --sky: #9fd9ff;
+  --blob: #bfeaff;
+  --field: #ffffffc7;
+  --edge: #ffffffeb;
+  --line: #78bfea4d;
+  --s1: #78bfea4d;
+  --s2: #ffffffd9;
+  --s3: #b5e5ff33;
+  --link: #2b6ca9;
+  --card-a: #f8fdff;
+  --card-b: #d8f1ff;
+  --menu: #fbfeff;
+  --danger: #d9363e;
+  --safe-top: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --safe-bottom: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+  --gutter: clamp(12px, 4vw, 18px);
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #101a27;
+  --ink: #eaf2fa;
+  --muted: #a9b7c6;
+  --blob: #20384d;
+  --field: #172638c7;
+  --edge: #ffffff1f;
+  --line: #7cc4f53d;
+  --s1: #0000003d;
+  --s2: #ffffff06;
+  --s3: #0000002e;
+  --link: #7cc4f5;
+  --menu: #1b2a3a;
+  --danger: #ff7076;
+}
+

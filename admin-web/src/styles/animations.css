@@ -1,0 +1,98 @@
+/**
+ * Styles: Animations
+ * Motion and transition effects.
+ */
+
+.page > :not(.overlay):not(.reports) {
+  animation: rise 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+.page > :nth-child(2) {
+  animation-delay: 0.07s;
+}
+.page > :nth-child(3) {
+  animation-delay: 0.14s;
+}
+.page > :nth-child(n + 4) {
+  animation-delay: 0.21s;
+}
+.reports > .report {
+  animation: rise 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+.reports > .report:nth-child(2) {
+  animation-delay: 0.07s;
+}
+.reports > .report:nth-child(3) {
+  animation-delay: 0.14s;
+}
+.stats > .card,
+.grid > .card,
+.report {
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+.stats > .card:hover,
+.grid > .card:hover,
+.report:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 36px #1e5a8c26;
+}
+.btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -60%;
+  width: 40%;
+  background: linear-gradient(100deg, #0000, #fff9, #0000);
+  transform: skewX(-20deg);
+}
+.btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px #5ab4f066;
+}
+.btn:hover:not(:disabled)::after {
+  left: 130%;
+  transition: left 0.7s;
+}
+.btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+.brand-panel > :not(.bubble) {
+  animation: rise 0.7s backwards;
+}
+.brand-panel > :nth-child(2) {
+  animation-delay: 0.1s;
+}
+.auth-panel form > * {
+  animation: rise 0.5s backwards;
+}
+
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes glow {
+  50% {
+    box-shadow: 0 0 0 6px #2f80b71f;
+  }
+}

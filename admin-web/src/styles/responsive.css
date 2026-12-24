@@ -1,0 +1,57 @@
+/**
+ * Styles: Responsive
+ * Smaller screen layouts.
+ */
+@media (max-width: 1300px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 900px) {
+  .login {
+    grid-template-columns: 1fr;
+    overflow-y: auto;
+  }
+  .brand-panel {
+    padding: 28px;
+    border-radius: 0 0 48px 48px;
+  }
+  .brand-copy {
+    margin: 28px 0 0;
+    padding-bottom: 24px;
+  }
+  .brand-copy h1 {
+    font-size: 30px;
+  }
+}
+@media (max-width: 800px) {
+  .config {
+    grid-template-columns: 1fr;
+  }
+  .config > .card:first-child .chips {
+    flex-direction: row;
+  }
+}
+@media (max-width: 760px) {
+  aside {
+    width: 200px;
+  }
+  main {
+    padding: 16px;
+  }
+  .stats,
+  .minis {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

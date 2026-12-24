@@ -1,0 +1,21 @@
+/**
+ * Styles: App
+ * App-level styles.
+ */
+@import "./styles/01-tokens.css";
+@import "./styles/02-global.css";
+@import "./styles/03-layout.css";
+@import "./styles/04-cards.css";
+@import "./styles/05-buttons.css";
+@import "./styles/06-forms.css";
+@import "./styles/07-dropdown.css";
+@import "./styles/08-calendar-and-time-picker.css";
+@import "./styles/09-switches-and-checkboxes.css";
+@import "./styles/10-auth.css";
+@import "./styles/11-dashboard.css";
+@import "./styles/12-commitment-type-selector.css";
+@import "./styles/13-bottom-navigation.css";
+@import "./styles/14-lists-and-details.css";
+@import "./styles/15-maps.css";
+@import "./styles/16-dialogs-and-snackbar.css";
+@import "./styles/17-animations.css";
